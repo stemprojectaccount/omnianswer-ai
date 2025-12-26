@@ -1,0 +1,7 @@
+{
+  "name": "OmniAnswer AI",
+  "description": "An intelligent conversational agent capable of answering a wide range of questions using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
